@@ -1,0 +1,10 @@
+body {
+    font-size: 20px;
+    background-image: url("https://i.imgur.com/d0VaHaE.jpeg");
+    color: red;
+    font-family: monospace;
+}
+
+.flex {
+    display: flex;
+}
